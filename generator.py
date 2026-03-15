@@ -37,7 +37,7 @@ def generate_payload(target_description):
 if __name__ == "__main__":
 
     description = input(
-        "Enter payload description (e.g., 'Windows 11 Reverse Shell with AMSI bypasss'): "
+        "[PAYLOAD] Enter payload description: "
     )
     payload = generate_payload(description)
     print("\n--- GENERATED PAYLOAD ---\n")
